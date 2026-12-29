@@ -34,11 +34,12 @@ const Committee = () => {
     { name: "Harpreet Singh Arora", affiliation: "Tel-Aviv University, Israel" }
   ];
 
-  // const coConveners = [
-  //   { name: "Sri Lekha Bandla", affiliation: "Dr. Reddy's Laboratories, New Jersey, USA" },
-  //   { name: "Shally Garg", affiliation: "Nvidia Corporation, USA , Santa Clara" },
-  //   { name: "Geetha Krishna Sangam", affiliation: "Tata Consultancy Services, USA" }
-  // ];
+  const coConveners = [
+    { name: "Srinath Gopinath", affiliation: "Independent Researcher, USA" },
+    // { name: "Sri Lekha Bandla", affiliation: "Dr. Reddy's Laboratories, New Jersey, USA" },
+    // { name: "Shally Garg", affiliation: "Nvidia Corporation, USA , Santa Clara" },
+    // { name: "Geetha Krishna Sangam", affiliation: "Tata Consultancy Services, USA" }
+  ];
 
   const publicityChairs = [
     { name: "Valentina Emilia Balas", affiliation: "Aurel Vlaicu University of Arad, Romania" },
