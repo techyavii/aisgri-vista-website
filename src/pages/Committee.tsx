@@ -280,7 +280,7 @@ const Committee = () => {
             <CommitteeSection title="Conference Chair(s)" members={conferenceChairs} />
             <CommitteeSection title="Technical Program Chair(s)" members={technicalProgramChairs} />
             <CommitteeSection title="Convener(s)" members={conveners} />
-            {/* <CommitteeSection title="Co-Convener(s)" members={coConveners} /> */}
+            <CommitteeSection title="Co-Convener(s)" members={coConveners} />
             <CommitteeSection title="Publicity Chair(s)" members={publicityChairs} />
             <CommitteeSection title="Organising Chair(s)" members={organisingChairs} />
             <CommitteeSection title="Publication Chair(s)" members={publicationChairs} />
