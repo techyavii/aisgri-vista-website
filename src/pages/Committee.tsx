@@ -59,6 +59,9 @@ const Committee = () => {
     { name: "Dr. Prasanalakshmi B", affiliation: "King Khalid University, Saudi Arabia" },
     { name: "Professor Jennifer George", affiliation: "Goldsmiths, University of London, UK" }
   ];
+  const coPublicationChairs = [
+    { name: "Ashish Anand", affiliation: "Marriott, USA" },
+  ];
 
   // const advisoryCommittee = [
   //   { name: "Yaun Yin", affiliation: "Goldsmiths, University of London, UK" },
@@ -284,6 +287,7 @@ const Committee = () => {
             <CommitteeSection title="Publicity Chair(s)" members={publicityChairs} />
             <CommitteeSection title="Organising Chair(s)" members={organisingChairs} />
             <CommitteeSection title="Publication Chair(s)" members={publicationChairs} />
+            <CommitteeSection title="Co-Publication Chair(s)" members={coPublicationChairs} />
             
             {/* Advisory Committee */}
             <div className="mt-8">
